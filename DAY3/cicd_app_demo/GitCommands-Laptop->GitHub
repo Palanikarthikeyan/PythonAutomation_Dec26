@@ -1,0 +1,36 @@
+(local-lab) C:\Users\karth\project-C>git init
+Initialized empty Git repository in C:/Users/karth/project-C/.git/
+
+(local-lab) C:\Users\karth\project-C>git config --global user.email 'YOUREMAIL@gmail.com'
+
+(local-lab) C:\Users\karth\project-C>git config --global user.name 'YOURPROFILENAME'
+
+(local-lab) C:\Users\karth\project-C>git add .
+
+
+
+(local-lab) C:\Users\karth\project-C>git commit -m "initial commit"
+[master (root-commit) 1b03035] initial commit
+ 5 files changed, 24 insertions(+)
+ create mode 100644 __pycache__/app.cpython-314.pyc
+ create mode 100644 __pycache__/test_app.cpython-314-pytest-9.2.0.pyc
+ create mode 100644 app.py
+ create mode 100644 requirements.txt
+ create mode 100644 test_app.py
+
+(local-lab) C:\Users\karth\project-C>git branch -M main
+
+(local-lab) C:\Users\karth\project-C>git remote add origin https://github.com/YOURNAME/PYTHON-CICD-DEMO-DEC.git
+
+(local-lab) C:\Users\karth\project-C>git push -u origin main
+Enumerating objects: 8, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (8/8), 2.11 KiB | 431.00 KiB/s, done.
+Total 8 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Palanikarthikeyan/PYTHON-CICD-DEMO-DEC.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+(local-lab) C:\Users\karth\project-C>
